@@ -21,7 +21,7 @@ Windows 10 / 11 (64-bit) · free · installs just for you, no admin needed · up
 
 **🏠 A Home that remembers**
 - Picks up exactly where you stopped, even weeks later
-- Rows for Continue watching, Recently added, Favorites and Watch again, with real pictures from each video
+- Rows for Continue watching, Recently added, Favorites, Watch again and your web videos, with real pictures from each one
 - Clean titles: `Her.2013.1080p.BluRay.x264.mkv` becomes **Her · 2013**
 - A library that finds your videos and music by itself, with search (`Ctrl+F`)
 
@@ -32,7 +32,8 @@ Windows 10 / 11 (64-bit) · free · installs just for you, no admin needed · up
 - A small music mini player that sits in the corner while you work
 
 **🪟 Fits around your day**
-- Mini player: a small window that stays on top of everything else
+- Mini player: a small window that stays on top of everything else, and rearranges itself to any size
+- **Sleep timer**: 15 min, 30 min, 1 hour or the end of this video / song; the sound fades out, then Lumen pauses
 - Line things up in the queue, or let Lumen play the next file in the folder (the next episode) on its own
 - Windows' media keys and media controls work
 - Snapshots of any frame
@@ -44,7 +45,8 @@ Windows 10 / 11 (64-bit) · free · installs just for you, no admin needed · up
 **✨ Smooth and easy to learn**
 - A short tour on first launch, tips when they're useful, and a list of everything Lumen can do
 - Every shortcut can be changed; press `?` to see them all
-- Animations at your screen's refresh rate
+- Smooth by default: animations at your screen's refresh rate, and you can grab and drag any list to scroll it
+- Prefer frosted glass and shadows? One switch in Settings → Performance
 
 **🎞 For film lovers and students**
 - Step through a scene frame by frame, loop a moment with **A–B loop**, and write **shot notes** at exact timecodes
