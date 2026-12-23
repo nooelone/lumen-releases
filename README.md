@@ -1,57 +1,73 @@
 # Lumen
 
-**A video player for Windows, made for watching films closely.**
+**A free, modern video and music player for Windows.**
 
-Lumen is a free, modern video player designed by a cinema student, for people who don't just watch films but study them: step through a scene frame by frame, loop a shot, write notes at an exact timecode, and see HDR films the way they were meant to look.
+Lumen plays your films, series, videos and music in one clean, fast app. It remembers where you stopped, puts your library on a Home screen that looks like a streaming service, and plays almost any file you throw at it. No ads, no account, no setup.
 
 ### [⬇ Download the latest version](https://github.com/nooelone/lumen-releases/releases/latest)
 
 Windows 10 / 11 (64-bit) · free · installs just for you, no admin needed · updates itself
 
-<!-- Screenshots: drag images into this editor on GitHub and they'll appear here. Suggested: Home, a film playing, the subtitle settings, the shot-notes card. -->
+<!-- Screenshots: drag images into this editor on GitHub and they'll appear here. Suggested: Home, a film playing, the music player, the mini player. -->
 
 ---
 
 ## What it does
 
-**🎞 Study a scene**
-- Step one frame forward or back, exactly
-- **A–B loop**: press `A` where a moment starts and `A` where it ends, and Lumen repeats it
-- **Shot notes**: `Shift+N` writes a note at the current frame; export them all with timecodes to a `.txt`
-- Full-resolution snapshots, copy the timecode, framing guides (aspect masks, thirds, safe areas)
+**▶ Plays almost everything**
+- MKV, MP4, AVI, MOV, MP3, FLAC… it runs on VLC's engine, so you never have to install codecs
+- Drop a file on the window, double-click it in Explorer, or open a whole folder
+- Paste a YouTube, Vimeo or Twitch link with `Ctrl+V` and it plays right there
 
 **🏠 A Home that remembers**
-- Opens on the exact frame where you stopped, playing quietly in the background
-- Rows for Continue watching, Recently added, Favorites, Short films and Watch again
+- Picks up exactly where you stopped, even weeks later
+- Rows for Continue watching, Recently added, Favorites and Watch again, with real pictures from each video
 - Clean titles: `Her.2013.1080p.BluRay.x264.mkv` becomes **Her · 2013**
+- A library that finds your videos and music by itself, with search (`Ctrl+F`)
 
-**🌗 HDR done right**
-- HDR10 films are tone-mapped for normal screens, so the picture isn't grey and washed out, even for files that don't say they're HDR
+**🎵 Made for music too**
+- A proper now-playing screen with the cover, and colours that follow the album art
+- Playlists, a queue you can drag things into, shuffle and repeat
+- An equalizer with presets
+- A small music mini player that sits in the corner while you work
+
+**🪟 Fits around your day**
+- Mini player: a small window that stays on top of everything else
+- Line things up in the queue, or let Lumen play the next file in the folder (the next episode) on its own
+- Windows' media keys and media controls work
+- Snapshots of any frame
 
 **💬 Subtitles your way**
-- Any font on your PC, size, colour, outline, shadow, background box and height, with a live preview
+- Add a subtitle file, pick a track, fix subtitles or sound that are early or late
+- Any font on your PC, size, colour, outline and background, with a live preview
 
-**And also**
-- Plays almost every format (it runs on VLC's engine)
-- Play YouTube, Vimeo or Twitch links: copy a link, press `Ctrl+V`
-- Add a separate audio file to a video, audio waveform on the seek bar, mini player, every shortcut can be changed
-- Signed automatic updates: Lumen only installs updates that were signed by its maker
+**✨ Smooth and easy to learn**
+- A short tour on first launch, tips when they're useful, and a list of everything Lumen can do
+- Every shortcut can be changed; press `?` to see them all
+- Animations at your screen's refresh rate
+
+**🎞 For film lovers and students**
+- Step through a scene frame by frame, loop a moment with **A–B loop**, and write **shot notes** at exact timecodes
+- Framing guides (thirds, aspect masks, safe areas) and copy-the-timecode
+- HDR10 and phone (HLG) videos converted properly for normal screens, so they're not grey and washed out
 
 ## Installing
 
 1. Download **Lumen-Setup-x.x.x.exe** from the [latest release](https://github.com/nooelone/lumen-releases/releases/latest).
 2. Run it. If Windows shows *"Windows protected your PC"*, click **More info**, then **Run anyway**. Lumen isn't signed with a paid certificate, which is normal for independent apps.
-3. That's it. Future versions arrive by themselves: Lumen asks before installing anything.
+3. That's it. New versions arrive by themselves, and Lumen asks before installing anything. Updates are signed: Lumen only installs updates signed by its maker.
+
+Prefer not to install? Each release also has a **portable** version you can unzip and run.
 
 **Check your download (optional):** on the release page, each file shows its `sha256` code. In PowerShell, run `Get-FileHash .\Lumen-Setup-x.x.x.exe` and compare.
 
 ## Who made it
 
-Designed by **Rayane Elkhyati** (Ryan Khyati), cinema & audiovisual student at ENSAD Mohammedia, Morocco.
+Designed by **Rayane Elkhyati** (Ryan Khyati), a cinema & audiovisual student at ENSAD Mohammedia, Morocco, who wanted a player that's nice to use every day.
 
 Lumen was built with **Claude** (Anthropic's AI) as the developer: I designed the interface and features, directed the work, and tested every version with feedback from friends.
 
-[Instagram @rhyso_xo](https://www.instagram.com/rhyso_xo/) · [LinkedIn](https://www.linkedin.com/in/rayane-elkhyati-2a2a06320/)
+[Instagram @lumenplayer](https://www.instagram.com/lumenplayer/) · [Instagram @rhyso_xo](https://www.instagram.com/rhyso_xo/) · [LinkedIn](https://www.linkedin.com/in/rayane-elkhyati-2a2a06320/)
 
 Feedback and bug reports are welcome: open an [issue](https://github.com/nooelone/lumen-releases/issues).
 
