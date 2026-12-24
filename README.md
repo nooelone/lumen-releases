@@ -4,7 +4,11 @@
 
 Lumen plays your films, series, videos and music in one clean, fast app. It remembers where you stopped, puts your library on a Home screen that looks like a streaming service, and plays almost any file you throw at it. No ads, no account, no setup.
 
-### [⬇ Download the latest version](https://github.com/nooelone/lumen-releases/releases/latest)
+<p>
+  <a href="https://github.com/nooelone/lumen-releases/releases/latest/download/Lumen-Setup-x64.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20%20Download%20for%20Windows-64--bit%20installer-2F86F0?style=for-the-badge" alt="Download Lumen for Windows (64-bit installer)" height="44"></a>
+</p>
+
+<sub>Prefer no install? <a href="https://github.com/nooelone/lumen-releases/releases/latest/download/Lumen-Portable-x64.zip">Portable version (.zip)</a> · <a href="https://github.com/nooelone/lumen-releases/releases/latest">All downloads & what's new</a></sub>
 
 Windows 10 / 11 (64-bit) · free · installs just for you, no admin needed · updates itself
 
@@ -55,7 +59,7 @@ Windows 10 / 11 (64-bit) · free · installs just for you, no admin needed · up
 
 ## Installing
 
-1. Download **Lumen-Setup-x.x.x.exe** from the [latest release](https://github.com/nooelone/lumen-releases/releases/latest).
+1. Click **Download for Windows** above (or grab **Lumen-Setup-x.x.x.exe** from the [latest release](https://github.com/nooelone/lumen-releases/releases/latest)).
 2. Run it. If Windows shows *"Windows protected your PC"*, click **More info**, then **Run anyway**. Lumen isn't signed with a paid certificate, which is normal for independent apps.
 3. That's it. New versions arrive by themselves, and Lumen asks before installing anything. Updates are signed: Lumen only installs updates signed by its maker.
 
